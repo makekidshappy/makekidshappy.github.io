@@ -1,0 +1,5 @@
+# Search engines and AI search bots are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://makekidshappy.github.io/sitemap.xml
